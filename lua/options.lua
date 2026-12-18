@@ -100,20 +100,12 @@ if vim.g.neovide then
     change_scale_factor(1 / 1.10)
   end)
 
-  -- Copy/paste from system clipboard specifically for Neovide GUI
-  vim.keymap.set({'n', 'v'}, '<C-S-c>', '"+y', { noremap = true, silent = true })
-  vim.keymap.set({'n', 'v'}, '<C-S-v>', '"+p', { noremap = true, silent = true })
-  vim.keymap.set('i', '<C-S-v>', '<C-r>+', { noremap = true, silent = true })
-  vim.keymap.set('c', '<C-S-v>', '<C-r>+', { noremap = true, silent = true })
-  vim.keymap.set('t', '<C-S-v>', '<C-\\><C-n>"+pi', { noremap = true, silent = true })
-
-  -- Allow normal <C-v> to still be block visual mode, but if user wants GUI standard:
-  vim.keymap.set('n', '<C-v>', '"+p', { noremap = true, silent = true })
-  vim.keymap.set('v', '<C-c>', '"+y', { noremap = true, silent = true })
-  vim.keymap.set('i', '<C-v>', '<C-r>+', { noremap = true, silent = true })
-  vim.keymap.set('c', '<C-v>', '<C-r>+', { noremap = true, silent = true })
-  vim.keymap.set('t', '<C-v>', '<C-\\><C-n>"+pi', { noremap = true, silent = true })
-
+  -- macOS: Cmd+C / Cmd+V / Cmd+S for clipboard in Neovide
+  vim.keymap.set({ "n", "v" }, "<D-c>", '"+y', { silent = true })
+  vim.keymap.set({ "n", "v" }, "<D-v>", '"+p', { silent = true })
+  vim.keymap.set({ "i", "c" }, "<D-v>", "<C-r>+", { silent = true })
+  vim.keymap.set("t", "<D-v>", '<C-\\><C-n>"+pi', { silent = true })
+  vim.g.neovide_input_use_logo = true
 
   -- Window settings
   -- vim.g.neovide_opacity = 0.95
