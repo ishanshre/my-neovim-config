@@ -141,14 +141,14 @@ mv ~/.local/share/nvim ~/.local/share/nvim.bak 2>/dev/null
 mv ~/.local/state/nvim ~/.local/state/nvim.bak 2>/dev/null
 mv ~/.cache/nvim ~/.cache/nvim.bak 2>/dev/null
 
-git clone <YOUR-REPO-URL> ~/.config/nvim
+git clone git@github.com:ishanshre/my-neovim-config.git ~/.config/nvim
 nvim
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-git clone <YOUR-REPO-URL> $env:LOCALAPPDATA\nvim
+git clone git@github.com:ishanshre/my-neovim-config.git $env:LOCALAPPDATA\nvim
 nvim
 ```
 
