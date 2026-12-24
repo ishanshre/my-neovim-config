@@ -2,6 +2,8 @@
 
 Lua config built on [lazy.nvim](https://github.com/folke/lazy.nvim). Plugin versions are pinned in `lazy-lock.json`.
 
+> **macOS users: use the `mac_version` branch, not `main`.** This branch is the macOS-compatible version of the config.
+
 - Leader key: `<Space>`
 - Colorscheme: catppuccin (kanagawa and rose-pine are also loaded)
 - Neovide settings (font, zoom, Cmd+C/V clipboard) live in `lua/options.lua`
@@ -70,7 +72,7 @@ mv ~/.local/share/nvim ~/.local/share/nvim.bak 2>/dev/null
 mv ~/.local/state/nvim ~/.local/state/nvim.bak 2>/dev/null
 mv ~/.cache/nvim ~/.cache/nvim.bak 2>/dev/null
 
-git clone git@github.com:ishanshre/my-neovim-config.git ~/.config/nvim
+git clone -b mac_version git@github.com:ishanshre/my-neovim-config.git ~/.config/nvim
 nvim
 ```
 
