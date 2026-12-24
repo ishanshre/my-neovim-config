@@ -103,6 +103,7 @@ brew install neovim git tree-sitter-cli rust node python go ripgrep fd fzf lazyg
 xcode-select --install                    # C compiler and make
 brew install --cask font-jetbrains-mono-nerd-font
 ```
+**macOS users:** this branch is not for macOS. Use the [`mac_version`](https://github.com/ishanshre/my-neovim-config/tree/mac_version) branch instead.
 
 Set the Nerd Font in your terminal (iTerm2, Ghostty, kitty, ...).
 
